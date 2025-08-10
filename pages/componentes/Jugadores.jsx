@@ -87,7 +87,7 @@ setsegundo(0)
 }
 
 
-gi
+
 
 
     return<div>
