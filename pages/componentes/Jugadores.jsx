@@ -93,7 +93,8 @@ setsegundo(0)
 
 
     return<div>
-        <h2>yamil aybar </h2>
+        
+        
         <input onChange={ function(e){setinputseg (e.target.value)  }} placeholder="tanto"  value={inputseg}></input>
         <button onClick={function(){ numero()  }}>puntos</button>
         <h3>titulo del juego</h3>
