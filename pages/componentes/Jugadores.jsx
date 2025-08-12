@@ -84,6 +84,8 @@ if(segundo >= 200  ){
 
 alert( " ya hay un ganador")
 setsegundo(0)
+
+
 }
 
 
