@@ -5,6 +5,8 @@ import styles from"./jugadores.module.css"
 export default function Jugadores(){
 
 
+    
+
 let [agregando,setagregando]=useState(" ")
 let [agregados,setagregados]=useState([])
 let [cambioBonton,setcambioBoton]=useState(true)
